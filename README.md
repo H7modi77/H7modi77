@@ -65,7 +65,7 @@ This account is the archive of my university coursework, labs and projects, orga
 
 | Course / Project | Scope |
 |:--|:--|
-| [**ARTI402 — Deep Learning**](https://github.com/H7modi77/ARTI402) | 10 labs: neural networks, RNNs/LSTMs, autoencoders, attention |
+| [**ARTI402 — Deep Learning**](https://github.com/H7modi77/ARTI402) | 11 labs: neural networks, RNNs/LSTMs, autoencoders, attention |
 | [**NLP**](https://github.com/H7modi77/NLP) | 13 labs: text processing up to Transformers (BERT, DistilBERT) |
 | [**Project NLP — SMS Spam Detection**](https://github.com/H7modi77/Project-NLP) | Course project: TF-IDF vs Sentence-BERT for detecting obfuscated SMS spam |
 | [**Image Processing**](https://github.com/H7modi77/Image-Processing) | 10 labs on image processing techniques |
@@ -103,11 +103,11 @@ This account is the archive of my university coursework, labs and projects, orga
 ## 05 &nbsp;·&nbsp; Recent Activity
 
 <!-- AUTO:RECENT:START -->
-- [**Project NLP**](https://github.com/H7modi77/Project-NLP) · updated 6 hours ago
+- [**Project NLP**](https://github.com/H7modi77/Project-NLP) · updated 5 hours ago
+- [**ARTI402**](https://github.com/H7modi77/ARTI402) · updated 5 hours ago
 - [**NLP**](https://github.com/H7modi77/NLP) · updated 4 days ago
 - [**TAWHID FC**](https://github.com/H7modi77/TAWHID-FC) · updated 4 days ago
-- [**H7 Smart City**](https://github.com/H7modi77/H7-Smart-City) · updated 13 days ago
-- [**Saudi ANPR**](https://github.com/H7modi77/Saudi-ANPR) · updated 13 days ago
+- [**H7 Smart City**](https://github.com/H7modi77/H7-Smart-City) · updated 14 days ago
 <!-- AUTO:RECENT:END -->
 
 <br />
