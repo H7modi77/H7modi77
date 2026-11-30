@@ -103,7 +103,7 @@ This account is the archive of my university coursework, labs and projects, orga
 ## 05 &nbsp;·&nbsp; Recent Activity
 
 <!-- AUTO:RECENT:START -->
-- [**Project NLP**](https://github.com/H7modi77/Project-NLP) · updated 9 hours ago
+- [**Project NLP**](https://github.com/H7modi77/Project-NLP) · updated 1 hour ago
 - [**ARTI402**](https://github.com/H7modi77/ARTI402) · updated 1 day ago
 - [**NLP**](https://github.com/H7modi77/NLP) · updated 5 days ago
 - [**TAWHID FC**](https://github.com/H7modi77/TAWHID-FC) · updated 5 days ago
