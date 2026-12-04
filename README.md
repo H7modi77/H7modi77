@@ -103,11 +103,11 @@ This account is the archive of my university coursework, labs and projects, orga
 ## 05 &nbsp;·&nbsp; Recent Activity
 
 <!-- AUTO:RECENT:START -->
-- [**Project NLP**](https://github.com/H7modi77/Project-NLP) · updated 2 days ago
-- [**ARTI402**](https://github.com/H7modi77/ARTI402) · updated 2 days ago
+- [**Project NLP**](https://github.com/H7modi77/Project-NLP) · updated 3 days ago
+- [**ARTI402**](https://github.com/H7modi77/ARTI402) · updated 3 days ago
 - [**NLP**](https://github.com/H7modi77/NLP) · updated 9 days ago
 - [**TAWHID FC**](https://github.com/H7modi77/TAWHID-FC) · updated 9 days ago
-- [**H7 Smart City**](https://github.com/H7modi77/H7-Smart-City) · updated 18 days ago
+- [**H7 Smart City**](https://github.com/H7modi77/H7-Smart-City) · updated 19 days ago
 <!-- AUTO:RECENT:END -->
 
 <br />
