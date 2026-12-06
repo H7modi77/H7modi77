@@ -107,7 +107,7 @@ This account is the archive of my university coursework, labs and projects, orga
 - [**ARTI402**](https://github.com/H7modi77/ARTI402) · updated 4 days ago
 - [**NLP**](https://github.com/H7modi77/NLP) · updated 11 days ago
 - [**TAWHID FC**](https://github.com/H7modi77/TAWHID-FC) · updated 11 days ago
-- [**H7 Smart City**](https://github.com/H7modi77/H7-Smart-City) · updated 20 days ago
+- [**H7 Smart City**](https://github.com/H7modi77/H7-Smart-City) · updated 21 days ago
 <!-- AUTO:RECENT:END -->
 
 <br />
