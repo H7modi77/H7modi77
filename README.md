@@ -103,11 +103,11 @@ This account is the archive of my university coursework, labs and projects, orga
 ## 05 &nbsp;·&nbsp; Recent Activity
 
 <!-- AUTO:RECENT:START -->
-- [**Image Processing**](https://github.com/H7modi77/Image-Processing) · updated 9 days ago
+- [**Image Processing**](https://github.com/H7modi77/Image-Processing) · updated 10 days ago
 - [**Project NLP**](https://github.com/H7modi77/Project-NLP) · updated 15 days ago
 - [**ARTI402**](https://github.com/H7modi77/ARTI402) · updated 15 days ago
-- [**NLP**](https://github.com/H7modi77/NLP) · updated 21 days ago
-- [**TAWHID FC**](https://github.com/H7modi77/TAWHID-FC) · updated 21 days ago
+- [**NLP**](https://github.com/H7modi77/NLP) · updated 22 days ago
+- [**TAWHID FC**](https://github.com/H7modi77/TAWHID-FC) · updated 22 days ago
 <!-- AUTO:RECENT:END -->
 
 <br />
